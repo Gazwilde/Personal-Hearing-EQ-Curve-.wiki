@@ -1,5 +1,8 @@
 How the ear works
 
 Different types of hearing tests 
+1. Pure Tone testing 
+
+This test is perform with the use of headphones. The person being tested is placed in a quite room or chamber. Test tones at different frequencies are played through one side of the headphones at a time. When the person being tested hears a tone they either press a button connected to the software, or raise their hand to let the operator know when they have heard a tone.  
 
 Which one to use and why 
